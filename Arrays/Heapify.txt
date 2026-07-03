@@ -1,0 +1,9 @@
+Leaf node require 0 swapping 
+if number of element n => n/2 leaf
+o(n)
+
+// Deletion in heap tree
+// delete root
+// delete left
+// O(1) => best
+delete root => 
