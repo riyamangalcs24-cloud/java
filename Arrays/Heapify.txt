@@ -7,3 +7,7 @@ o(n)
 // delete left
 // O(1) => best
 delete root => 
+
+
+
+
